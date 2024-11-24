@@ -16,4 +16,4 @@
 [[Control Cardio](https://docs.google.com/spreadsheets/d/1zwJ4YHYq--Uw06h4KFLKWfBcHAWPFLrJNePz44sXBTg/edit?usp=sharing )]
 
 ### Presentaciones sobre rutinas y ejercicios para mantener el físico ante cambios alimenticios.
-[[Presentaciones]((https://app.presentations.ai/view/bE4Ur6 )]
+[[Presentaciones](https://app.presentations.ai/view/bE4Ur6 )]
